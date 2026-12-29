@@ -1,10 +1,18 @@
 # Robar hoy, leer mañana
 
+**Trusted** · [Payments](https://github.com/yeremivr/trusted-payments) · [Access](https://github.com/yeremivr/trusted-access) · **Encryption**
+
 Alguien puede copiar hoy una comunicación cifrada, guardarla sin entender nada y esperar. Si dentro de unos años existe un computador cuántico capaz de romper RSA y las curvas elípticas, abrirá ese archivo como si nunca hubiera tenido candado.
 
 Este proyecto parte de una pregunta práctica: **de todo lo que cifra una organización, ¿qué habría que cambiar primero?**
 
-> **Trusted** es una serie sobre confianza digital. [Payments](https://github.com/yeremivr/trusted-payments) pregunta quién puede confirmar un pago; [Access](https://github.com/yeremivr/trusted-access), quién puede entrar; **Encryption**, cuánto tiempo seguirá siendo secreto lo que ciframos.
+## Pruébalo antes de seguir leyendo
+
+Inventa un secreto, ciérralo con dos candados y adelanta el reloj hasta 2036. Solo uno de los dos resiste.
+
+**[Abrir la bóveda](https://yeremivr.github.io/boveda-2036/)**
+
+Funciona en el navegador, con cifrado real. El ataque cuántico es simulado.
 
 ## Lo que encontramos
 
@@ -54,6 +62,12 @@ Los demás se ejecutan igual. El quinto necesita OpenSSL 3.5 o posterior; si tie
 ## Límites
 
 No usamos un computador cuántico. El segundo programa reproduce con números pequeños la idea del algoritmo de Shor, y en la simulación del robo la clave se le entrega directamente al atacante. Los años y niveles de impacto son supuestos nuestros, visibles al inicio del primer archivo para que cualquiera pueda cambiarlos.
+
+## Queda una pregunta abierta
+
+Un secreto bien guardado protege lo que ya pasó. ¿Pero quién garantiza que lo que te cuentan ocurrió de verdad?
+
+Con esa duda empieza **[Trusted Payments](https://github.com/yeremivr/trusted-payments)**: un comercio recibe la alerta, entrega el producto y nadie había pagado.
 
 ## El trabajo completo
 
