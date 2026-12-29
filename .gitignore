@@ -1,0 +1,4 @@
+# Llaves de prueba: se generan al ejecutar el laboratorio
+laboratorio_tls/
+__pycache__/
+*.key
