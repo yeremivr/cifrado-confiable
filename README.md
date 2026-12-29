@@ -1,6 +1,6 @@
 # Robar hoy, leer mañana
 
-**Trusted** · [Payments](https://github.com/yeremivr/trusted-payments) · [Access](https://github.com/yeremivr/trusted-access) · **Encryption**
+**Confianza digital** · [Pagos](https://github.com/yeremivr/pagos-confiables) · [Accesos](https://github.com/yeremivr/accesos-confiables) · **Cifrado**
 
 Alguien puede copiar hoy una comunicación cifrada, guardarla sin entender nada y esperar. Si dentro de unos años existe un computador cuántico capaz de romper RSA y las curvas elípticas, abrirá ese archivo como si nunca hubiera tenido candado.
 
@@ -67,7 +67,7 @@ No usamos un computador cuántico. El segundo programa reproduce con números pe
 
 Un secreto bien guardado protege lo que ya pasó. ¿Pero quién garantiza que lo que te cuentan ocurrió de verdad?
 
-Con esa duda empieza **[Trusted Payments](https://github.com/yeremivr/trusted-payments)**: un comercio recibe la alerta, entrega el producto y nadie había pagado.
+Con esa duda empieza **[Pagos confiables](https://github.com/yeremivr/pagos-confiables)**: un comercio recibe la alerta, entrega el producto y nadie había pagado.
 
 ## El trabajo completo
 
