@@ -4,6 +4,8 @@ Alguien puede copiar hoy una comunicación cifrada, guardarla sin entender nada 
 
 Este proyecto parte de una pregunta práctica: **de todo lo que cifra una organización, ¿qué habría que cambiar primero?**
 
+> **Trusted** es una serie sobre confianza digital. [Payments](https://github.com/yeremivr/trusted-payments) pregunta quién puede confirmar un pago; [Access](https://github.com/yeremivr/trusted-access), quién puede entrar; **Encryption**, cuánto tiempo seguirá siendo secreto lo que ciframos.
+
 ## Lo que encontramos
 
 Evaluamos diez sistemas de una organización ficticia. El primero de la lista no fue el portal web ni la app móvil, sino los **respaldos en la nube**: guardan copias de todo, deben seguir siendo secretos durante 20 años y su clave viaja protegida con RSA-2048.
@@ -53,6 +55,8 @@ Los demás se ejecutan igual. El quinto necesita OpenSSL 3.5 o posterior; si tie
 
 No usamos un computador cuántico. El segundo programa reproduce con números pequeños la idea del algoritmo de Shor, y en la simulación del robo la clave se le entrega directamente al atacante. Los años y niveles de impacto son supuestos nuestros, visibles al inicio del primer archivo para que cualquiera pueda cambiarlos.
 
-## Autoría
+## El trabajo completo
 
-Trabajo grupal del curso de Criptografía, Ingeniería de Ciberseguridad, UPC, 2026.
+El [informe completo](docs/informe.pdf) incluye el inventario, la matriz de riesgo, el plan de migración y a sus autores.
+
+UPC, 2026.
